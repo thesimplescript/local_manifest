@@ -2,7 +2,7 @@
 <manifest>
     <!-- Samsung SM8350 Common Trees -->
     <project name="thesimplescript/android_device_samsung_sm8350-common" path="device/samsung/sm8350-common" remote="github" revision="main" />
-    <project name="saadelasfur/android_kernel_samsung_sm8350" path="kernel/samsung/sm8350" remote="github" revision="ksu-next" />
+    <project name="nostalgiceagle/android_kernel_samsung_sm8350" path="kernel/samsung/sm8350" remote="github" revision="qpr2" />
     <!-- Dependencies -->
     <project name="thesimplescript/android_device_qcom_common" path="device/qcom/common" remote="github" revision="main" />
     <project name="thesimplescript/android_hardware_samsung" path="hardware/samsung" remote="github" revision="main" />
